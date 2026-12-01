@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DIMPLEWEBIT | Web Development & Digital Marketing Agency</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="logo">DIMPLE<span>WEBIT</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu">☰</button>
+      <nav class="nav-links" id="navLinks">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#categories">Website Categories</a>
+        <a href="#contact">Contact</a>
+        <a href="tel:8302041768" class="btn-nav">Call Now</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-content">
+      <h1>Grow Your Brand Online with <span>DIMPLEWEBIT</span></h1>
+      <p>We build high-converting websites and run result-driven SEO, Meta Ads, Google Ads, and Social Media Marketing campaigns to scale your business.</p>
+      <div class="hero-buttons">
+        <a href="#contact" class="btn btn-primary">Get Free Consultation</a>
+        <a href="https://wa.me/918302041768?text=Hi%20DIMPLEWEBIT,%20I%20want%20to%20discuss%20a%20project." target="_blank" rel="noopener" class="btn btn-whatsapp">WhatsApp Us</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="services" class="section">
+    <div class="container">
+      <h2 class="section-title">Our Core Services</h2>
+      <p class="section-subtitle">Complete digital solutions tailored for your business growth</p>
+      <div class="grid">
+        <div class="card"><div class="icon">💻</div><h3>Web Development</h3><p>Fast, mobile-friendly, and modern websites built with clean code to represent your brand professionally.</p></div>
+        <div class="card"><div class="icon">🔍</div><h3>SEO Services</h3><p>Rank higher on Google search results, boost organic traffic, and get discovered by ready-to-buy customers.</p></div>
+        <div class="card"><div class="icon">📱</div><h3>Social Media Marketing</h3><p>Engaging content creation, page management, and organic brand growth across Instagram, Facebook, and LinkedIn.</p></div>
+        <div class="card"><div class="icon">🎯</div><h3>Meta Ads</h3><p>High-ROI Facebook & Instagram ad campaigns designed to generate quality leads, inquiries, and sales.</p></div>
+        <div class="card"><div class="icon">📈</div><h3>Google Ads</h3><p>Targeted Search, Display, and YouTube ads to capture high-intent customers searching for your services.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="categories" class="section bg-light">
+    <div class="container">
+      <h2 class="section-title">Website Categories We Build</h2>
+      <p class="section-subtitle">Custom designs crafted for every industry and goal</p>
+      <div class="grid">
+        <div class="card category-card"><div class="icon">✨</div><h3>Personal Care</h3><p>Elegant websites for salons, skincare brands, wellness clinics, and beauty professionals.</p></div>
+        <div class="card category-card"><div class="icon">🎨</div><h3>Portfolio Websites</h3><p>Showcase your creative work, photography, designs, or personal brand with a clean portfolio.</p></div>
+        <div class="card category-card"><div class="icon">👔</div><h3>Professional Websites</h3><p>Credible online presence for doctors, lawyers, consultants, CAs, and independent experts.</p></div>
+        <div class="card category-card"><div class="icon">🛒</div><h3>E-Commerce Websites</h3><p>Complete online stores with product catalogs, cart, secure payment gateway, and order tracking.</p></div>
+        <div class="card category-card"><div class="icon">✍️</div><h3>Blog Websites</h3><p>SEO-optimized, fast-loading publishing platforms for writers, educators, and content creators.</p></div>
+        <div class="card category-card"><div class="icon">🏢</div><h3>Business Websites</h3><p>Corporate websites built to build trust, showcase services, and convert visitors into clients.</p></div>
+        <div class="card category-card"><div class="icon">📍</div><h3>Local Business Websites</h3><p>Local SEO-ready websites for shops, cafes, gyms, and service providers to attract nearby customers.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <div class="container contact-wrapper">
+      <div class="contact-info">
+        <h2>Let's Start Your Project</h2>
+        <p>Ready to take your business online or run profitable ad campaigns? Reach out today!</p>
+        <div class="info-item"><strong>📞 Phone / WhatsApp:</strong><a href="tel:8302041768">+91 8302041768</a></div>
+        <div class="info-item"><strong>✉️ Email:</strong><a href="mailto:dimplewebit@gmail.com">dimplewebit@gmail.com</a></div>
+        <div class="contact-actions">
+          <a href="tel:8302041768" class="btn btn-primary">Call: 8302041768</a>
+          <a href="https://wa.me/918302041768" target="_blank" rel="noopener" class="btn btn-whatsapp">Chat on WhatsApp</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <h3>Send an Inquiry</h3>
+        <input type="text" id="name" placeholder="Your Name" required />
+        <input type="tel" id="phone" placeholder="Your Phone / WhatsApp Number" required />
+        <select id="service" required>
+          <option value="">Select Service or Website Category</option>
+          <option value="Web Development">Web Development</option>
+          <option value="SEO Services">SEO Services</option>
+          <option value="Social Media Marketing">Social Media Marketing</option>
+          <option value="Meta Ads">Meta Ads</option>
+          <option value="Google Ads">Google Ads</option>
+          <option value="Personal Care Website">Personal Care Website</option>
+          <option value="Portfolio Website">Portfolio Website</option>
+          <option value="Professional Website">Professional Website</option>
+          <option value="E-Commerce Website">E-Commerce Website</option>
+          <option value="Blog Website">Blog Website</option>
+          <option value="Business Website">Business Website</option>
+          <option value="Local Business Website">Local Business Website</option>
+        </select>
+        <textarea id="message" rows="4" placeholder="Tell us about your project..." required></textarea>
+        <button type="submit" class="btn btn-primary full-width">Send via WhatsApp</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© 2026 <strong>DIMPLEWEBIT</strong>. All Rights Reserved. | 📞 8302041768 | ✉️ dimplewebit@gmail.com</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
